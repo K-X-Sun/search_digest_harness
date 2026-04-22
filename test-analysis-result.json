@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-04-22T13:40:33.641Z",
+  "topic": "autoresearch",
+  "total_scraped": 3,
+  "filtered_count": 3,
+  "filters": {
+    "min_innovation": 0.5,
+    "min_quality": 0.5,
+    "min_relevance": 0.5
+  },
+  "items": [
+    {
+      "id": "github:microsoft/autogen",
+      "title": "microsoft/autogen",
+      "url": "https://github.com/microsoft/autogen",
+      "source_type": "github",
+      "source_name": "GitHub",
+      "fetched_at": "2026-04-22T10:00:00Z",
+      "published_at": "2023-08-01T00:00:00Z",
+      "abstract": "Enable Next-Gen Large Language Model Applications",
+      "content": "AutoGen is a framework that enables development of LLM applications using multiple agents that can converse with each other.",
+      "tags": [
+        "python",
+        "llm",
+        "agents"
+      ],
+      "metadata": {
+        "stars": 15234,
+        "forks": 2456,
+        "updated_at": "2026-04-21T00:00:00Z",
+        "language": "Python"
+      },
+      "scores": {
+        "innovation": 0.5,
+        "quality": 0.5,
+        "team_credibility": 0.9,
+        "relevance": 0.5,
+        "overall": 0.58
+      },
+      "summary": "Summary placeholder for microsoft/autogen"
+    },
+    {
+      "id": "arxiv:2604.08224",
+      "title": "AutoResearch: Automating Scientific Discovery",
+      "url": "https://arxiv.org/abs/2604.08224",
+      "source_type": "arxiv",
+      "source_name": "arXiv AI Papers",
+      "fetched_at": "2026-04-22T10:00:00Z",
+      "published_at": "2026-04-15T00:00:00Z",
+      "authors": [
+        "John Smith",
+        "Jane Doe"
+      ],
+      "abstract": "We present AutoResearch, a novel framework for automating the scientific research process using large language models and autonomous agents.",
+      "tags": [
+        "AI",
+        "research",
+        "automation"
+      ],
+      "metadata": {
+        "arxiv_id": "2604.08224",
+        "arxiv_categories": [
+          "cs.AI",
+          "cs.LG"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2604.08224.pdf"
+      },
+      "scores": {
+        "innovation": 0.5,
+        "quality": 0.5,
+        "team_credibility": 0.5,
+        "relevance": 0.5,
+        "overall": 0.5
+      },
+      "summary": "Summary placeholder for AutoResearch: Automating Scientific Discovery"
+    },
+    {
+      "id": "arxiv:2603.12345",
+      "title": "Benchmarking LLM Performance on Research Tasks",
+      "url": "https://arxiv.org/abs/2603.12345",
+      "source_type": "arxiv",
+      "source_name": "arXiv AI Papers",
+      "fetched_at": "2026-04-22T10:00:00Z",
+      "published_at": "2026-03-10T00:00:00Z",
+      "authors": [
+        "Alice Brown"
+      ],
+      "abstract": "This paper evaluates various LLMs on research task benchmarks.",
+      "tags": [
+        "benchmarking",
+        "evaluation"
+      ],
+      "metadata": {
+        "arxiv_id": "2603.12345",
+        "arxiv_categories": [
+          "cs.CL"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2603.12345.pdf"
+      },
+      "scores": {
+        "innovation": 0.5,
+        "quality": 0.5,
+        "team_credibility": 0.5,
+        "relevance": 0.5,
+        "overall": 0.5
+      },
+      "summary": "Summary placeholder for Benchmarking LLM Performance on Research Tasks"
+    }
+  ]
+}

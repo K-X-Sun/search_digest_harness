@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harness Engineering 周报 - Weekly Digest</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: #f5f5f5;
+      padding: 20px;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      background: white;
+      padding: 40px;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    h1 {
+      color: #1a1a1a;
+      margin-bottom: 10px;
+      font-size: 2.5em;
+    }
+    .meta {
+      color: #666;
+      margin-bottom: 30px;
+      font-size: 0.95em;
+    }
+    .stats {
+      background: #f8f9fa;
+      padding: 20px;
+      border-radius: 6px;
+      margin-bottom: 30px;
+      display: flex;
+      gap: 30px;
+    }
+    .stat {
+      display: flex;
+      flex-direction: column;
+    }
+    .stat-value {
+      font-size: 2em;
+      font-weight: bold;
+      color: #2563eb;
+    }
+    .stat-label {
+      color: #666;
+      font-size: 0.9em;
+    }
+    .section {
+      margin-bottom: 40px;
+    }
+    .section-title {
+      font-size: 1.8em;
+      color: #1a1a1a;
+      margin-bottom: 20px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #e5e7eb;
+    }
+    .item {
+      margin-bottom: 30px;
+      padding: 20px;
+      background: #fafafa;
+      border-radius: 6px;
+      border-left: 4px solid #2563eb;
+    }
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 10px;
+    }
+    .item-title {
+      font-size: 1.3em;
+      font-weight: 600;
+      color: #1a1a1a;
+      margin-bottom: 5px;
+    }
+    .item-title a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+    .item-title a:hover {
+      text-decoration: underline;
+    }
+    .item-meta {
+      color: #666;
+      font-size: 0.9em;
+      margin-bottom: 10px;
+    }
+    .item-authors {
+      color: #555;
+      font-size: 0.95em;
+      margin-bottom: 10px;
+    }
+    .item-abstract {
+      color: #444;
+      line-height: 1.7;
+      margin-bottom: 10px;
+    }
+    .item-summary {
+      background: white;
+      padding: 15px;
+      border-radius: 4px;
+      font-style: italic;
+      color: #555;
+      margin-top: 10px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 12px;
+      font-size: 0.85em;
+      font-weight: 500;
+      margin-right: 8px;
+    }
+    .badge-arxiv { background: #fee2e2; color: #991b1b; }
+    .badge-github { background: #dbeafe; color: #1e40af; }
+    .badge-blog { background: #fef3c7; color: #92400e; }
+    .badge-pwc { background: #dcfce7; color: #166534; }
+    .badge-conference { background: #f3e8ff; color: #6b21a8; }
+    .tags {
+      margin-top: 10px;
+    }
+    .tag {
+      display: inline-block;
+      background: #e5e7eb;
+      color: #374151;
+      padding: 3px 10px;
+      border-radius: 4px;
+      font-size: 0.85em;
+      margin-right: 6px;
+      margin-top: 4px;
+    }
+    .scores {
+      display: flex;
+      gap: 15px;
+      margin-top: 10px;
+      font-size: 0.9em;
+    }
+    .score {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .score-label {
+      color: #666;
+    }
+    .score-value {
+      font-weight: 600;
+      color: #2563eb;
+    }
+    .footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid #e5e7eb;
+      color: #666;
+      font-size: 0.9em;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Harness Engineering 周报</h1>
+    <div class="meta">Weekly Digest • 2026-04-22</div>
+
+    <div class="stats">
+      <div class="stat">
+        <div class="stat-value">6</div>
+        <div class="stat-label">Selected Items</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value">6</div>
+        <div class="stat-label">Total Collected</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value">0</div>
+        <div class="stat-label">Sources</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">📄 Research Papers</h2>
+      
+    <div class="item">
+      <div class="item-header">
+        <div>
+          <div class="item-title">
+            <a href="https://arxiv.org/abs/2603.03329" target="_blank">AutoHarness: Improving LLM Agents by Automatically Synthesizing a Code Harness</a>
+          </div>
+          <div class="item-meta">
+            <span class="badge badge-arxiv">arXiv</span>
+            Published: 3/1/2026
+          </div>
+        </div>
+      </div>
+
+      
+        <div class="item-authors">
+          <strong>Authors:</strong> Google DeepMind researchers
+        </div>
+      
+
+      
+        <div class="item-abstract">This work demonstrates that smaller language models like Gemini-2.5-Flash can automatically synthesize code harnesses through iterative refinement based on environment feedback.</div>
+      
+
+      
+        <div class="item-summary">
+          <strong>Summary:</strong> Google DeepMind 提出 AutoHarness，证明小型语言模型可以通过基于环境反馈的迭代优化自动合成代码 harness。在 145 个 TextArena 游戏的实验中，自动生成的 harness 使小模型达到甚至超越大模型的性能，这代表了通过 harness engineering 而非单纯扩大模型规模来提升可靠性和效率的重要突破。
+        </div>
+      
+
+      
+        <div class="scores">
+          <div class="score">
+            <span class="score-label">Innovation:</span>
+            <span class="score-value">0.95</span>
+          </div>
+          <div class="score">
+            <span class="score-label">Quality:</span>
+            <span class="score-value">0.92</span>
+          </div>
+          <div class="score">
+            <span class="score-label">Relevance:</span>
+            <span class="score-value">0.95</span>
+          </div>
+        </div>
+      
+
+      
+        <div class="tags">
+          <span class="tag">AutoHarness</span><span class="tag">LLM agents</span><span class="tag">Google DeepMind</span>
+        </div>
+      
+    </div>
+  
+    <div class="item">
+      <div class="item-header">
+        <div>
+          <div class="item-title">
+            <a href="https://arxiv.org/abs/2603.05344" target="_blank">Building Effective AI Coding Agents for the Terminal: Scaffolding, Harness, Context Engineering, and Lessons Learned</a>
+          </div>
+          <div class="item-meta">
+            <span class="badge badge-arxiv">arXiv</span>
+            Published: 3/1/2026
+          </div>
+        </div>
+      </div>
+
+      
+        <div class="item-authors">
+          <strong>Authors:</strong> Multiple authors from academia
+        </div>
+      
+
+      
+        <div class="item-abstract">This paper presents a comprehensive study on building AI coding agents specifically designed for terminal environments.</div>
+      
+
+      
+        <div class="item-summary">
+          <strong>Summary:</strong> 本文全面研究了终端环境下 AI 编程代理的构建，提出 agent harness 是将无状态 LLM 转变为持久化、工具使用、自我纠错代理的核心基础设施。文章介绍了用 Rust 编写的开源命令行编程代理 OPENDEV，并详细分析了 scaffolding 模式、上下文工程技术以及生产环境部署的实践经验。
+        </div>
+      
+
+      
+        <div class="scores">
+          <div class="score">
+            <span class="score-label">Innovation:</span>
+            <span class="score-value">0.90</span>
+          </div>
+          <div class="score">
+            <span class="score-label">Quality:</span>
+            <span class="score-value">0.90</span>
+          </div>
+          <div class="score">
+            <span class="score-label">Relevance:</span>
+            <span class="score-value">0.98</span>
+          </div>
+        </div>
+      
+
+      
+        <div class="tags">
+          <span class="tag">AI agents</span><span class="tag">harness</span><span class="tag">terminal</span><span class="tag">coding agents</span>
+        </div>
+      
+    </div>
+  
+    <div class="item">
+      <div class="item-header">
+        <div>
+          <div class="item-title">
+            <a href="https://arxiv.org/abs/2402.14261" target="_blank">Copilot Evaluation Harness: Evaluating LLM-Guided Software Programming</a>
+          </div>
+          <div class="item-meta">
+            <span class="badge badge-arxiv">arXiv</span>
+            Published: 2/1/2024
+          </div>
+        </div>
+      </div>
+
+      
+        <div class="item-authors">
+          <strong>Authors:</strong> Microsoft Research and GitHub team
+        </div>
+      
+
+      
+        <div class="item-abstract">The Copilot Evaluation Harness provides a standardized framework for evaluating LLM-guided programming assistants.</div>
+      
+
+      
+        <div class="item-summary">
+          <strong>Summary:</strong> 微软研究院和 GitHub 团队提出 Copilot Evaluation Harness，为评估 LLM 引导的编程助手提供标准化框架。该 harness 覆盖代码生成、文档生成、测试用例生成、bug 修复和工作空间理解等多种场景，已被多个组织采用用于内部基准测试。
+        </div>
+      
+
+      
+        <div class="scores">
+          <div class="score">
+            <span class="score-label">Innovation:</span>
+            <span class="score-value">0.75</span>
+          </div>
+          <div class="score">
+            <span class="score-label">Quality:</span>
+            <span class="score-value">0.88</span>
+          </div>
+          <div class="score">
+            <span class="score-label">Relevance:</span>
+            <span class="score-value">0.85</span>
+          </div>
+        </div>
+      
+
+      
+        <div class="tags">
+          <span class="tag">evaluation</span><span class="tag">GitHub Copilot</span><span class="tag">Microsoft</span>
+        </div>
+      
+    </div>
+  
+    </div><div class="section">
+      <h2 class="section-title">💻 GitHub Repositories</h2>
+      
+    <div class="item">
+      <div class="item-header">
+        <div>
+          <div class="item-title">
+            <a href="https://github.com/coleam00/archon" target="_blank">Archon - Open-Source Harness Builder for AI Coding</a>
+          </div>
+          <div class="item-meta">
+            <span class="badge badge-github">GitHub</span>
+            Published: 6/1/2025
+          </div>
+        </div>
+      </div>
+
+      
+
+      
+        <div class="item-abstract">Archon is the first open-source harness builder specifically designed for AI coding agents.</div>
+      
+
+      
+        <div class="item-summary">
+          <strong>Summary:</strong> Archon 是首个专为 AI 编程代理设计的开源 harness builder，通过提供工作流引擎来编排 LLM 调用、工具使用和状态管理，使 AI 编程变得确定性和可重复。该框架支持多个 LLM 提供商并内置常用开发工具集成，使团队能够像传统软件一样对 AI 编程工作流进行版本控制、测试和部署。
+        </div>
+      
+
+      
+        <div class="scores">
+          <div class="score">
+            <span class="score-label">Innovation:</span>
+            <span class="score-value">0.85</span>
+          </div>
+          <div class="score">
+            <span class="score-label">Quality:</span>
+            <span class="score-value">0.82</span>
+          </div>
+          <div class="score">
+            <span class="score-label">Relevance:</span>
+            <span class="score-value">0.98</span>
+          </div>
+        </div>
+      
+
+      
+        <div class="tags">
+          <span class="tag">typescript</span><span class="tag">AI coding</span><span class="tag">harness builder</span>
+        </div>
+      
+    </div>
+  
+    <div class="item">
+      <div class="item-header">
+        <div>
+          <div class="item-title">
+            <a href="https://github.com/EleutherAI/lm-evaluation-harness" target="_blank">EleutherAI/lm-evaluation-harness</a>
+          </div>
+          <div class="item-meta">
+            <span class="badge badge-github">GitHub</span>
+            Published: 1/1/2021
+          </div>
+        </div>
+      </div>
+
+      
+
+      
+        <div class="item-abstract">The de facto standard for independent, reproducible evaluation of language models.</div>
+      
+
+      
+        <div class="item-summary">
+          <strong>Summary:</strong> EleutherAI 的语言模型评估 Harness (lm-eval) 是业界公认的独立、可复现的语言模型评估标准，作为 Hugging Face 开放 LLM 排行榜的后端，已被数百篇研究论文引用。该框架提供统一接口测试 200+ 评估任务，被 NVIDIA、Cohere、BigScience 等主流 AI 实验室内部使用。
+        </div>
+      
+
+      
+        <div class="scores">
+          <div class="score">
+            <span class="score-label">Innovation:</span>
+            <span class="score-value">0.70</span>
+          </div>
+          <div class="score">
+            <span class="score-label">Quality:</span>
+            <span class="score-value">0.90</span>
+          </div>
+          <div class="score">
+            <span class="score-label">Relevance:</span>
+            <span class="score-value">0.75</span>
+          </div>
+        </div>
+      
+
+      
+        <div class="tags">
+          <span class="tag">python</span><span class="tag">evaluation</span><span class="tag">LLM</span>
+        </div>
+      
+    </div>
+  
+    </div><div class="section">
+      <h2 class="section-title">📝 Articles & Blogs</h2>
+      
+    <div class="item">
+      <div class="item-header">
+        <div>
+          <div class="item-title">
+            <a href="https://dev.to/bruce_he/harness-engineering-why-the-system-around-your-ai-agent-matters-more-than-the-model-3kmk" target="_blank">Harness Engineering: Why the System Around Your AI Agent Matters More Than the Model</a>
+          </div>
+          <div class="item-meta">
+            <span class="badge badge-blog">Blog</span>
+            Published: 3/1/2026
+          </div>
+        </div>
+      </div>
+
+      
+        <div class="item-authors">
+          <strong>Authors:</strong> Bruce He
+        </div>
+      
+
+      
+        <div class="item-abstract">This article explores a fundamental shift in AI engineering: the model is often the least important component.</div>
+      
+
+      
+        <div class="item-summary">
+          <strong>Summary:</strong> 本文通过生产部署案例研究揭示了 AI 工程的根本性转变：模型往往是成功 AI 代理中最不重要的组件。作者论证 harness engineering 对实际性能的影响远超模型选择。关键洞察包括：上下文工程的价值是切换到更大模型的 10-100 倍，工具设计和错误处理是关键失败点，反馈循环和自我纠错机制区分玩具项目和生产系统。
+        </div>
+      
+
+      
+        <div class="scores">
+          <div class="score">
+            <span class="score-label">Innovation:</span>
+            <span class="score-value">0.78</span>
+          </div>
+          <div class="score">
+            <span class="score-label">Quality:</span>
+            <span class="score-value">0.85</span>
+          </div>
+          <div class="score">
+            <span class="score-label">Relevance:</span>
+            <span class="score-value">0.99</span>
+          </div>
+        </div>
+      
+
+      
+        <div class="tags">
+          <span class="tag">harness engineering</span><span class="tag">AI agents</span><span class="tag">production</span>
+        </div>
+      
+    </div>
+  
+    </div>
+
+    <div class="footer">
+      Generated by digestpapers • Data from web-discovery
+    </div>
+  </div>
+</body>
+</html>
